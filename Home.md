@@ -1,3 +1,3 @@
 Welcome to the temp wiki!
 
-YOLO ! Yolo ! Yolo !
+YOLO ! Yolo ! A!
